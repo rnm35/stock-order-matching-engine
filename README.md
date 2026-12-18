@@ -1,11 +1,11 @@
 # Stock Order Matching Engine
 
 [![CI](https://github.com/rnm35/stock-order-matching-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/rnm35/stock-order-matching-engine/actions/workflows/ci.yml)
-[![Web demo](https://github.com/rnm35/stock-order-matching-engine/actions/workflows/pages.yml/badge.svg)](https://rnm35.github.io/stock-order-matching-engine/)
+[![Web demo](https://github.com/rnm35/stock-order-matching-engine/actions/workflows/pages.yml/badge.svg)](https://stockorder.manrajsandhu.dev/)
 [![Release](https://img.shields.io/github/v/release/rnm35/stock-order-matching-engine)](https://github.com/rnm35/stock-order-matching-engine/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Live demo:** https://rnm35.github.io/stock-order-matching-engine/ (the engine running as
+**Live demo:** https://stockorder.manrajsandhu.dev/ (the engine running as
 WebAssembly in your browser, with simulated traders).
 
 A C++20 limit order book and matching engine. It reads buy/sell orders, matches them with
